@@ -1,0 +1,13 @@
+PyQt6
+aiohttp
+aiodns
+requests
+requests[socks]
+pysocks
+colorama
+loguru
+dnspython
+fire
+tenacity
+sqlalchemy
+beautifulsoup4

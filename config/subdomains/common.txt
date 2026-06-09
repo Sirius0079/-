@@ -1,0 +1,84 @@
+# Common Subdomains
+# This file contains commonly used subdomain prefixes for brute force discovery
+
+# Standard services
+www
+mail
+ftp
+pop
+smtp
+imap
+ns1
+ns2
+
+# Web interfaces
+admin
+administrator
+login
+panel
+dashboard
+portal
+cpanel
+whm
+webmail
+remote
+vpn
+
+# Development
+dev
+development
+test
+testing
+staging
+stage
+prod
+production
+demo
+beta
+
+# Applications
+api
+app
+apps
+mobile
+m
+blog
+shop
+store
+
+# Content
+static
+media
+assets
+img
+images
+css
+js
+files
+content
+
+# Infrastructure
+cdn
+edge
+cache
+proxy
+gateway
+lb
+loadbalancer
+
+# Database
+db
+database
+sql
+mysql
+postgres
+redis
+mongo
+
+# Monitoring
+monitor
+metrics
+grafana
+kibana
+log
+logger
